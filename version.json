@@ -1,6 +1,6 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "downloadUrl": "https://github.com/Enmado-UF/ROGUE_X/releases/latest",
   "directExeUrl": "https://github.com/Enmado-UF/ROGUE_X/releases/latest/download/ROGUE_X.exe",
-  "notes": "อัปเดต ROGUE X v1.0.1: แก้หน้า Settings ซ้อนทับ, ปรับหน้า Network เป็นโหมด LOW PING คลิกเดียว, ปรับตัวเร่งเกมเป็น High Priority ค่าเริ่มต้น, หน้า Clear Cache ติ๊กเฉพาะ Standby RAM เป็นค่าเริ่มต้น และอัปเกรดเส้นแสง UI ให้คมชัดขึ้น"
+  "notes": "อัปเดต ROGUE X v1.0.2: อัปเกรดระบบความปลอดภัย การตรวจสอบสิทธิ์ และเพิ่มความเสถียรในการทำงาน"
 }
