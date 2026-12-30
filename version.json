@@ -1,6 +1,6 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "downloadUrl": "https://github.com/Enmado-UF/ROGUE_X/releases/latest",
   "directExeUrl": "https://github.com/Enmado-UF/ROGUE_X/releases/latest/download/ROGUE_X.exe",
-  "notes": "อัปเดต ROGUE X v1.0.3: นำพรีเซ็ต ReShade ติดเครื่องออกเพื่อให้ผู้ใช้นำเข้าไฟล์ .ini ของตัวเองได้อิสระ และปรับปรุงระบบความปลอดภัย"
+  "notes": "อัปเดต ROGUE X v1.0.4: แก้ชื่อพรีเซ็ต ReShade ในช่องเลือกให้แสดงชื่อไฟล์จริง ปิดการสลับพรีเซ็ตอัตโนมัติตอนเปิดแอป และเพิ่มข้อความแนะนำเมื่อยังไม่ได้นำเข้าพรีเซ็ต"
 }
