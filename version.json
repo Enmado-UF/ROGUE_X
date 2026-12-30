@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "downloadUrl": "https://github.com/Enmado-UF/ROGUE_X/releases/latest",
   "directExeUrl": "https://github.com/Enmado-UF/ROGUE_X/releases/latest/download/ROGUE_X.exe",
-  "notes": "ROGUE X v1.0.0 — เปิดตัวเวอร์ชันเต็มครบทุกฟังก์ชัน: Dashboard & Smart Auto-Tune, Network LOW PING & 5-DNS Benchmark, SOCD Control, PC Boost (High Priority), ReShade v6.5.1 Auto-Installer, Clear Cache & Repair, AFK Timer และ Security Scanner"
+  "notes": "อัปเดต ROGUE X v1.0.1: แก้หน้า Settings ซ้อนทับ, ปรับหน้า Network เป็นโหมด LOW PING คลิกเดียว, ปรับตัวเร่งเกมเป็น High Priority ค่าเริ่มต้น, หน้า Clear Cache ติ๊กเฉพาะ Standby RAM เป็นค่าเริ่มต้น และอัปเกรดเส้นแสง UI ให้คมชัดขึ้น"
 }
