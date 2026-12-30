@@ -1,6 +1,6 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "downloadUrl": "https://github.com/Enmado-UF/ROGUE_X/releases/latest",
   "directExeUrl": "https://github.com/Enmado-UF/ROGUE_X/releases/latest/download/ROGUE_X.exe",
-  "notes": "อัปเดต ROGUE X v1.0.2: อัปเกรดระบบความปลอดภัย การตรวจสอบสิทธิ์ และเพิ่มความเสถียรในการทำงาน"
+  "notes": "อัปเดต ROGUE X v1.0.3: นำพรีเซ็ต ReShade ติดเครื่องออกเพื่อให้ผู้ใช้นำเข้าไฟล์ .ini ของตัวเองได้อิสระ และปรับปรุงระบบความปลอดภัย"
 }
