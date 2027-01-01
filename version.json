@@ -1,6 +1,6 @@
 {
-  "version": "1.0.4",
+  "version": "1.0.5",
   "downloadUrl": "https://github.com/Enmado-UF/ROGUE_X/releases/latest",
   "directExeUrl": "https://github.com/Enmado-UF/ROGUE_X/releases/latest/download/ROGUE_X.exe",
-  "notes": "อัปเดต ROGUE X v1.0.4: แก้ชื่อพรีเซ็ต ReShade ในช่องเลือกให้แสดงชื่อไฟล์จริง ปิดการสลับพรีเซ็ตอัตโนมัติตอนเปิดแอป และเพิ่มข้อความแนะนำเมื่อยังไม่ได้นำเข้าพรีเซ็ต"
+  "notes": "อัปเดต ROGUE X v1.0.5: อัปเกรดโปรไฟล์เครือข่ายเป็น 01 ROGUE X สูตรใหม่ และปรับปรุงปุ่มรีเซ็ตค่าเครือข่ายเริ่มต้น"
 }
