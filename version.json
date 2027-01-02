@@ -1,6 +1,6 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "downloadUrl": "https://github.com/Enmado-UF/ROGUE_X/releases/latest",
   "directExeUrl": "https://github.com/Enmado-UF/ROGUE_X/releases/latest/download/ROGUE_X.exe",
-  "notes": "อัปเดต ROGUE X v1.0.6: ปรับดีไซน์หน้า Network (01 ROGUE X NETWORK) ให้คลีนเรียบหรูยิ่งขึ้น พร้อมโปรไฟล์เครือข่ายสูตร ROGUE X"
+  "notes": "อัปเดต ROGUE X v1.0.7: เพิ่มโปรไฟล์เครือข่าย 02 LOW PING NETWORK คู่กับ 01 ROGUE X และย้าย 03 GAMING DNS เป็นแถบเต็มจออ่านง่ายขึ้น"
 }
